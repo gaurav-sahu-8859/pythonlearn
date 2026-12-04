@@ -49,3 +49,5 @@ print(a2)
 # # task
 # make class vehical
 # make inherited class car, plain, boat
+
+
